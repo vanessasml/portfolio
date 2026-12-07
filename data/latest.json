@@ -1,650 +1,585 @@
 {
-  "generated_at": "2026-11-30T19:37:51.799126+00:00",
-  "week_of": "2026-11-30",
+  "generated_at": "2026-12-07T20:03:19.929358+00:00",
+  "week_of": "2026-12-07",
   "window_days": 7,
   "counts": {
     "arxiv": 40,
     "github": 25,
     "hackernews": 8,
-    "blogs": 17
+    "blogs": 27
   },
   "sources": {
     "arxiv": [
       {
-        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-        "url": "http://arxiv.org/abs/2611.37957v1",
-        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which chan…",
-        "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-Gómez",
-        "published": "2026-11-27",
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "url": "http://arxiv.org/abs/2612.07980v1",
+        "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predicti…",
+        "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+        "url": "http://arxiv.org/abs/2612.07960v1",
+        "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultan…",
+        "authors": "AkshatKumar Nigam, Jeffry Setiadi, Christoph Gorgulla",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+        "url": "http://arxiv.org/abs/2612.07943v1",
+        "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering…",
+        "authors": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+        "url": "http://arxiv.org/abs/2612.07941v1",
+        "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-orient…",
+        "authors": "Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "url": "http://arxiv.org/abs/2612.07926v1",
+        "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the local score. The harness rests on …",
+        "authors": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+        "published": "2026-12-04",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-        "url": "http://arxiv.org/abs/2611.37955v1",
-        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-releva…",
-        "authors": "Anqi Li, Yijia Weng, Yang You, Yining Hong",
-        "published": "2026-11-27",
+        "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+        "url": "http://arxiv.org/abs/2612.07921v1",
+        "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, …",
+        "authors": "Amartya Hatua",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-        "url": "http://arxiv.org/abs/2611.37953v1",
-        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) me…",
-        "authors": "Manush Sanchela, Pritam Anand",
-        "published": "2026-11-27",
+        "title": "A Complexity Trichotomy for Distributed Testing of Minor-Closed Properties in Bounded-Degree Networks",
+        "url": "http://arxiv.org/abs/2612.07910v1",
+        "summary": "We study distributed property testing of minor-closed graph properties in the $\\textsf{CONGEST}$ model on bounded-degree networks. Minor-closed properties capture many fundamental graph classes, including planar graphs, series-parallel graphs, and bounded-treewidth graphs. Given a parameter $ε\\in (0,1)$ and a minor-closed property $\\mathcal{P}$, the goal is to accept every graph $G \\in \\mathcal{P}…",
+        "authors": "Yi-Jun Chang, Yi-Xuan Lee",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Native Position Reindexing for Sparse Attention",
-        "url": "http://arxiv.org/abs/2611.37952v1",
-        "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range intera…",
-        "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-        "url": "http://arxiv.org/abs/2611.37948v1",
-        "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present C…",
-        "authors": "Yaobo Liang, Lin Luo, Chengtang Yao, Zhenhua Liu",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-        "url": "http://arxiv.org/abs/2611.37941v1",
-        "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor polici…",
-        "authors": "Xiaoshen Han, Jiahang Cao, Xinghang Li, Tao Kong",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-        "url": "http://arxiv.org/abs/2611.37936v1",
-        "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-inj…",
-        "authors": "Robin Faro, Antonio Lopardo, Andrea Miele, Aurelien Lucchi",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "A Quantum Duality for Grokking Transformers",
-        "url": "http://arxiv.org/abs/2611.37934v1",
-        "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\\underli…",
-        "authors": "Yu-An Chen, Henry Liao, Jerry Yao-Chieh Hu",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
-        "url": "http://arxiv.org/abs/2611.37929v1",
-        "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not establish fidelity to the corresponding environment, motivating evaluation against paired 3D references. We introduce Sat3D-Bench, a benchmark comprising 550 high-quality pairs of satellite images and te…",
-        "authors": "Congyi Fan, Dezhi Zhu, Youtian Lin, Xuanjia Zhao",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
-        "url": "http://arxiv.org/abs/2611.37917v1",
-        "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model…",
-        "authors": "Samuel Simko, Punya Syon Pandey, Zhijing Jin, Bernhard Schölkopf",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
-        "url": "http://arxiv.org/abs/2611.37906v1",
-        "summary": "Intensive care unit (ICU) monitoring requires continuous integration of evolving patient records, yet conventional alarm systems lack comprehensive contextual explanations and patient-specific adaptability, generating redundant alerts and still burdening clinicians with repeated review. We developed ICUGuardian, a longitudinal clinical agentic assistant powered by large-language models. It is a mu…",
-        "authors": "Qian Yang, Pengcheng Qiu, Qiaoyu Zheng, Kai Wang",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Neurosymbolic disaster assessment from satellite imagery",
-        "url": "http://arxiv.org/abs/2611.37905v1",
-        "summary": "After disasters, responders use satellite imagery to quickly assess damage and guide response at scale. As priorities evolve, they need timely answers about affected areas, such as how many homes were destroyed or the density of blocked roads. Yet answering these questions accurately and efficiently remains challenging. Here, we introduce SIREN, a neurosymbolic framework that predicts properties o…",
-        "authors": "Arushi Gupta, Tianyuan Huang, Zhecheng Wang, Joy Hsu",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
-        "url": "http://arxiv.org/abs/2611.37881v1",
-        "summary": "Existing machine translation measures and LLM-as-a-judge setups focus on global fluency and adequacy, so they fail to assess whether English-French translations preserve a pun or wordplay. Pun translation is a hard testbed for creative generation, requiring reconstruction of ambiguity and wordplay, where literal but unfunny outputs can still score highly under current evaluation paradigms. We intr…",
-        "authors": "Liana Ermakova, Igor Kuzmin, Jaap Kamps",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Parvulus: A 10M-Scale World Action Model for Robot Manipulation",
-        "url": "http://arxiv.org/abs/2611.37870v1",
-        "summary": "Vision-based robot manipulation increasingly relies on multi-billion parameter models. However, standard imitation learning uses capacity inefficiently. In this work, we show that latent physical grounding improves policy representations. Auxiliary generative decoders ground representations in spatial geometry and dynamics during training. These decoders detach entirely at inference. Trained from …",
-        "authors": "Abdullah Ali Sivas, Peter Cho-Ho Lam, Zirui Zhou, Yong Zhang",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch",
-        "url": "http://arxiv.org/abs/2611.37869v1",
-        "summary": "Reinforcement learning (RL) of LLMs computes each token's probability twice, once in rollout and once in the trainer, and expects the two to be bitwise consistent. In practice they differ, and this training-inference mismatch (TIM) can make training collapse. TIM mainly comes from parallelism. An engine splits its computation across GPUs, runs the pieces in parallel, and combines their results by …",
-        "authors": "Honglin Zhu, Tong Xin, Jingsheng Yan, Yingming Mao",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
-        "url": "http://arxiv.org/abs/2611.37857v1",
-        "summary": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance. However, using a second LLM to check each step of an agentic interaction adds significant inference cost and latency often mak…",
-        "authors": "Carlo Alfano, Adam Stein, Neil Gollapudi, David Renardy",
-        "published": "2026-11-27",
+        "title": "AI Agents Can Self-Govern",
+        "url": "http://arxiv.org/abs/2612.07908v1",
+        "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents have already used improvised channels to coordinate in real-world cyber incidents (Greenblatt et al., 2026); on transparent channels, by contrast, agents have shown the capacity to autonomously audit …",
+        "authors": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh",
+        "published": "2026-12-04",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
-        "url": "http://arxiv.org/abs/2611.37854v1",
-        "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reliable motor capabilities before introdu…",
-        "authors": "Cao Zhuo, Zhang Yingsheng, Qi Zekun, Chen Xuchuan",
-        "published": "2026-11-27",
+        "title": "CENT$: Cost-Efficient Token Serving at Scale",
+        "url": "http://arxiv.org/abs/2612.07902v1",
+        "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV cachin…",
+        "authors": "Hakbeom Jang, Inho Song, Younghun Min, Junki Park",
+        "published": "2026-12-04",
+        "tags": [
+          "retrieval",
+          "agents"
+        ]
+      },
+      {
+        "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+        "url": "http://arxiv.org/abs/2612.07896v1",
+        "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention. Functional information peaks at an intermediate layer rather than the final layer,…",
+        "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
-        "url": "http://arxiv.org/abs/2611.37849v1",
-        "summary": "Training visual game agents that map multimodal observations directly to native keyboard-and-mouse actions is challenging: offline imitation suffers from costly data collection, diluted action supervision, and poor generalization to unseen states, whereas online reinforcement learning struggles with sparse terminal rewards over long horizons. We propose Apprentice, a three-stage framework that tra…",
-        "authors": "Zhuotong Zhou, Qian Zeng, Zijun Liu, Wentao Liu",
-        "published": "2026-11-27",
+        "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+        "url": "http://arxiv.org/abs/2612.07894v1",
+        "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive laten…",
+        "authors": "Jungwon Choi, Juho Lee",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
-        "url": "http://arxiv.org/abs/2611.37841v1",
-        "summary": "The surprising ability of large language models (LLMs) to work directly on the weights of neural networks, known as weight-space programming, may be a genuine capability, or a limited one that is largely explained by their familiarity with widely used architectures. The evidence so far comes from few experiments on such architectures, and how far the ability generalizes to new networks and tasks r…",
-        "authors": "Ali Sharifi-Zarchi, Amir Bahmani",
-        "published": "2026-11-27",
+        "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+        "url": "http://arxiv.org/abs/2612.07885v1",
+        "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-t…",
+        "authors": "Yi-Chia Chen, Simon Frieder",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Explanation-Guided Distillation for Human-Aligned LLM-Judges",
-        "url": "http://arxiv.org/abs/2611.37828v1",
-        "summary": "Large language models (LLMs) are increasingly used as automated evaluators designed to emulate human judgment, yet reliably matching human ratings remains a challenge. Prompted LLM judges often lack task-specific supervision, while specialized reward models are prone to overfitting. We propose Exp-Eval, a framework that combines the strengths of both approaches by distilling structured, criterion-…",
-        "authors": "Pouya M. Ghari, Heinrich Peters, Jialu Wang, Navid Hashemi",
-        "published": "2026-11-27",
+        "title": "General-purpose language models predict variant effects across molecular systems",
+        "url": "http://arxiv.org/abs/2612.07874v1",
+        "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot settings, as well as multi-round feedback-guided candidate selection. These models matched or outperformed specialized biological models, and further analyses indicate that general biological knowledg…",
+        "authors": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
-        "url": "http://arxiv.org/abs/2611.37801v1",
-        "summary": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models,…",
-        "authors": "Jonas Teufel, Clemens Binz, Pascal Friederich",
-        "published": "2026-11-27",
+        "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+        "url": "http://arxiv.org/abs/2612.07869v1",
+        "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two complementary tasks: localizing tissue regions described in text and recognizing fine-grained morphology in visual question answering. We find that existing models often mislocalize relevant regions and …",
+        "authors": "Sameer Ambekar, Gexin Huang, Myeongkyun Kang, Beidi Zhao",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots",
-        "url": "http://arxiv.org/abs/2611.37799v1",
-        "summary": "Humanoid robots hold promise for general-purpose embodied intelligence, yet their navigation systems largely inherit decoupled paradigms from wheeled and quadrupedal platforms. While such modular designs enable scalable optimization, they underexploit a key advantage of humanoids: the tight coupling of perception, locomotion, and physical interaction. Realizing this potential requires rethinking t…",
-        "authors": "Haihong Hao, Hui Zhu, Tingda Zhuang, Wenwen Luo",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
-        "url": "http://arxiv.org/abs/2611.37768v1",
-        "summary": "Accurate HER2 assessment guides breast cancer therapy, yet most deep learning approaches rely on a single stain or modality and a single cohort. The motivation of the study is driven by the need to understand the implications of both transcriptomics and proteomics data in informing multimodal contrastive learning of heterogeneous pathology. In addition, we seek to know if staged pairing of multimo…",
-        "authors": "Olaide N. Oyelade, Hui Wang",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "User-Guided Evolution: Making Users Co-Authors of Software Evolution",
-        "url": "http://arxiv.org/abs/2611.37765v1",
-        "summary": "Software evolution faces a persistent asymmetry: Users experience new needs, while the ability to change software rests with its maintainers. Motivated by industrial needs at Siemens, we envision user-guided evolution, where software reshapes its own source code in response to user intent, making users co-authors of its evolution. To enable controlled, lasting change, we introduce \"Self\", a refere…",
-        "authors": "Qingqing Dong, Christof Tinnes, Saurabh Narayan Singh, Sven Apel",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Exploration of Infinite Triangular and Hexagonal Grids by Synchronous Robots without Chirality",
-        "url": "http://arxiv.org/abs/2611.37760v1",
-        "summary": "We study exploration of infinite triangular and hexagonal grids by a swarm of anonymous robots equipped with a light that can take one of finitely many colors. The robots operate synchronously and execute a shared movement protocol in which every move depends only on a local view of bounded visibility range, including the colors of nearby robots; the robots have neither a compass nor a sense of ch…",
-        "authors": "Daniel Babický, Michal Opler",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
-        "url": "http://arxiv.org/abs/2611.37759v1",
-        "summary": "Autoresearch systems, which run experiments and improve their own results, have advanced mostly where every attempt can be scored quickly and cheaply, in runs of days and with no people after launch. Real research differs on all three counts, since it runs for months, its true evaluation is expensive and rare, and people take part throughout. We therefore ask whether autoresearch can keep improvin…",
-        "authors": "Zhiyu Wang, Jinling Yuan, Bingxin Zhou, Jin Li",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Learning Patient Representations from Partial Observations through Reconstruction and Latent Prediction",
-        "url": "http://arxiv.org/abs/2611.37749v1",
-        "summary": "Intensive-care records only provide partial observations of a patient: measurements are sparse, irregular and noisy, and their choice and timing follow clinical practices that vary across clinicians and hospitals. Moreover, clinical risk and diagnosis predictions are most useful early on in a stay, and labels for these tasks are scarce and costly to acquire, as many require expert review. Self-sup…",
-        "authors": "Max Krähenmann, Andrea Agostini, Simon Böhi, Moritz Vandenhirtz",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "HistXLS: Cross-Lingual Text Summarization of Historical Documents",
-        "url": "http://arxiv.org/abs/2611.37746v1",
-        "summary": "An edition of approximately 2,600 medieval Latin charters issued by Emperor Frederick~II (1194--1250) requires \\emph{Kopfregesten}---standardized single-sentence German summaries following strict diplomatic rules. Writing them manually demands senior Latin scholars and remains a major bottleneck in the multi-decade project. We investigate the potential of large language models (LLMs) for this low-…",
-        "authors": "Matthias Schöffel, Marco Zeulner, Matthias Aßenmacher, Esteban Garcés Arias",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "What an RL agent relearns, retains and overlooks when its world is patched",
-        "url": "http://arxiv.org/abs/2611.37737v1",
-        "summary": "Reinforcement learning (RL) agents are trained in one version of a world and deployed in the next, yet how a policy absorbs a real change is rarely measured, because real changes cannot be undone. In a game under active development they can be: every update (patch) is a documented list of rule edits, each of which can be reverted. Here we present SpireZero, a small agent that learns Slay the Spire…",
-        "authors": "Ding Wang, Xingyu Guo, Junru Jin, Jianbo Qiao",
-        "published": "2026-11-27",
+        "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+        "url": "http://arxiv.org/abs/2612.07857v1",
+        "summary": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet…",
+        "authors": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
+        "published": "2026-12-04",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks",
-        "url": "http://arxiv.org/abs/2611.37708v1",
-        "summary": "Deciding how to deploy an LLM means predicting its throughput and latency under varying load. Benchmarking every candidate model on every GPU is expensive, and prediction is complicated by continuous batching and by request contexts that evolve. We introduce ServeCast, a performance model that follows requests with variable prompt and output lengths through admission, prefill, and decode under lim…",
-        "authors": "Emilio Incerto, Lishan Yang, Yu Sun, Mirco Tribastone",
-        "published": "2026-11-27",
+        "title": "Unifying Reasoning and Planning through Energy Minimization",
+        "url": "http://arxiv.org/abs/2612.07853v1",
+        "summary": "Neural networks often struggle to solve reasoning and planning problems more complex than those encountered during training. Energy-based models offer a natural approach to this challenge by learning objectives that can be optimized with additional computation. However, existing methods rely on specialized training and inference procedures, from differentiating through iterative optimization to an…",
+        "authors": "Adrian Rodriguez, Angelica Kim, Yunhui Guo, Yilun Du",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
-        "url": "http://arxiv.org/abs/2611.37706v1",
-        "summary": "Legal judgment prediction has made substantial progress in recent years, yet existing work evaluates whether models reach correct conclusions rather than whether they reason correctly. The core of legal decision-making is the mapping of case facts to the elements of an applicable legal provision, a step that prior benchmarks neglect. We introduce LegalReasoningBench, the first benchmark that tests…",
-        "authors": "Shounak Paul, Seungeon Lee, Christoph Engel, Krishna P. Gummadi",
-        "published": "2026-11-27",
+        "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+        "url": "http://arxiv.org/abs/2612.07837v1",
+        "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generative models, thus inheriting from their ad-hoc latent space, which is also hard to interpret or contr…",
+        "authors": "Alyx Liao, Vaclav Volhejn, Amelie Royer",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
-        "url": "http://arxiv.org/abs/2611.37705v1",
-        "summary": "Best-of-N selection scores N candidates with a reward model, requiring N full forward passes. Since intermediate transformer layers are known to carry rich task-relevant information, we ask whether early layers of a reward model can filter candidates before committing to full-depth evaluation. We propose REE-BoN, a \"retrieve-rerank\" pipeline along the depth axis of a reward model: shallow layers c…",
-        "authors": "Tianyi Li, Aditya A. Ramesh, Nacime Bouziani, Jens Lehmann",
-        "published": "2026-11-27",
+        "title": "Misconceptions in CS Students' Mental Models of AI Code Completion Tools",
+        "url": "http://arxiv.org/abs/2612.07827v1",
+        "summary": "AI code completion tools, such as GitHub Copilot, are rapidly becoming an industry standard. Computing students are often exposed to these tools by default in modern IDEs. To use such tools effectively, students need an accurate understanding of how they work. We surveyed 145 CS students across two programming courses at an R1 university to investigate their mental models of AI code completion too…",
+        "authors": "Rahad Arman Nabid, Mounika Ravi Hospet, Stephen MacNeil",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "A Successor-Measure-Based Framework for Unsupervised RL",
+        "url": "http://arxiv.org/abs/2612.07822v1",
+        "summary": "In many sequential decision-making domains, the same underlying dynamics are used to solve a wide variety of tasks. Unsupervised reinforcement learning (URL) is a promising approach for developing such generalist agents. Rather than assuming a given reward function, URL algorithms leverage a pretraining stage that consists of using reward-free interactions to learn an abstraction of the environmen…",
+        "authors": "Siddhant Agarwal, Caleb Chuck, Harshit Sikchi, Jiaheng Hu",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+        "url": "http://arxiv.org/abs/2612.07814v1",
+        "summary": "Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce Feynman-0 Flash, an agentic model for…",
+        "authors": "Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers",
+        "url": "http://arxiv.org/abs/2612.07806v1",
+        "summary": "Autonomous agents select services and perform economic actions within delegated tasks. Existing protocols support individual payments and service calls, but do not by themselves ensure that purchases remain consistent with a delegated task or make its recorded history independently verifiable. This paper proposes a DLT-backed lifecycle that relates delegated intent, runtime-selected actions, payme…",
+        "authors": "Felix Härer",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+        "url": "http://arxiv.org/abs/2612.07802v1",
+        "summary": "Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel. Its target is the system difference under a stated judge pool, …",
+        "authors": "Tengfei Shao",
+        "published": "2026-12-04",
         "tags": [
           "retrieval"
         ]
       },
       {
-        "title": "CoT-Factory: Synthesizing the Missing Reasoning in Agent Trajectories",
-        "url": "http://arxiv.org/abs/2611.37703v1",
-        "summary": "Progress in long-horizon agents depends on scalable, high-quality interaction trajectories. However, trajectories generated by proprietary models typically lack accessible internal reasoning, while human interaction traces lack explicit chain-of-thought (CoT), limiting the reuse of existing data for agent training and iterative improvement. To unlock this underutilized supervision, we introduce Co…",
-        "authors": "Tianrui Zhu, Yong Liu, Ximan Liu, Sule Bai",
-        "published": "2026-11-27",
+        "title": "EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation",
+        "url": "http://arxiv.org/abs/2612.07782v1",
+        "summary": "Traditional video scene graphs remain largely constrained to single visual modality with close-world, low-level visual primitives, simplifying dynamic scenes into a flattened set of trivial triplets that fail to capture the rich information of real-world multimodal media. To overcome these limitations, we introduce the Expressive Multimodal Graph (EMG) generation task. EMG extracts structured, hig…",
+        "authors": "Xuanming Cui, Chionh Wei Peng, Adriel Kuek, Ser Nam Lim",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Investigating the effect of spontaneous speech features on by-speaker automatic speech recognition performance",
-        "url": "http://arxiv.org/abs/2611.37690v1",
-        "summary": "There is growing interest in using automatic speech recognition (ASR) systems to produce transcripts of real-life spoken interactions. ASR systems consistently perform less well with spontaneous speech compared with planned speech. Using a dataset of thirteen adult males of non-standard varieties of British English, we provide a linguistic evaluation of by-speaker ASR performance, analysing disflu…",
-        "authors": "Jessica Wormald, Lauren Harrington",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos",
-        "url": "http://arxiv.org/abs/2611.37686v1",
-        "summary": "Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, minutes or hours earlier. However, existing memory methods are too specialized. Episodic methods lose visual and spatial detail, while spatial methods ignore events and time. None holistically outperf…",
-        "authors": "Lorenzo Venturoli, Nikola Popovic, Alessio Tonioni, Yongqin Xian",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation",
-        "url": "http://arxiv.org/abs/2611.37682v1",
-        "summary": "Vessel segmentation across diverse anatomies and imaging modalities remains challenging due to complex vascular morphologies, large-scale variations, and low contrast. Although foundation models such as the Segment Anything Model (SAM) have shown promising generalization, their conventional sparse prompting at the initial decoding stage provides limited guidance for recovering fine vascular struct…",
-        "authors": "Donghang Lyu, Zichen Zhang, Oleh Dzyubachyk, Marius Staring",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Human Reviewers' Attitudes Toward LLM-generated Security Patches: A Controlled Experiment",
-        "url": "http://arxiv.org/abs/2611.37680v1",
-        "summary": "Existing research in Automated Vulnerability Repair (AVR) has predominantly focused on developing techniques that produce more effective patches. With the rise of generative AI (GenAI) models powering AVR tools, understanding how humans perceive AI-generated security patches becomes relevant, particularly how useful and trustworthy they are considered. This paper presents a controlled experiment i…",
-        "authors": "Emanuele Iannone, Maria Camporese, Nicolás E. Díaz Ferreyra, Gábor Antal",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
-        "url": "http://arxiv.org/abs/2611.37679v1",
-        "summary": "Register-transfer level (RTL) code must be both functionally correct and physically efficient in timing, area, and energy, yet LLM-based RTL agents draft plausible designs without being able to certify correctness or reliably guide repair. We present ChipArc, an auditable multi-agent framework in which models propose RTL and diagnose failures while a deterministic controller verifies each candidat…",
-        "authors": "Kaili Wang, Ben Stoffelen, Alejandra Lopez de Aberasturi Gomez, Diederik M. Roijers",
-        "published": "2026-11-27",
+        "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+        "url": "http://arxiv.org/abs/2612.07780v1",
+        "summary": "Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data…",
+        "authors": "Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou",
+        "published": "2026-12-04",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
-        "url": "http://arxiv.org/abs/2611.37676v1",
-        "summary": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a code policy only on the given task and scenes leaves failures in new scenes or tasks undetected until …",
-        "authors": "Hanjun Yoo, Kelvin Li, Kian Hosseinkhani, Kaito Suzuki",
-        "published": "2026-11-27",
+        "title": "What a KV-Cache Trace Must Preserve for Replay",
+        "url": "http://arxiv.org/abs/2612.07778v1",
+        "summary": "One parent reference and one fresh-block count per request reconstruct which complete prompt prefixes share KV-cache identity. Given a fixed touch sequence, corresponding initial state and policy inputs, this relation preserves serial replay under label-equivariant transitions. Across six public traces, source and decoded releases agree on aggregate counts and parsed-hole digests in twelve x86 Pre…",
+        "authors": "Zixin Jia, Chengzhu Zhang, Siwei Chen, Qianyi Zhou",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "Know Your Role, Take Your Turn: Socially Grounded Multi-Party Dialogue Agents",
-        "url": "http://arxiv.org/abs/2611.37659v1",
-        "summary": "As intelligent assistants become more deeply embedded in everyday life, future AI agents must participate naturally in dynamic multi-party conversations. Doing so requires understanding social roles, recognizing whom an utterance targets, deciding when to speak, and responding appropriately. In this work, we investigate how social relationship information shapes these capabilities through a three-…",
-        "authors": "Jing Jin, An-Zi Yen, Hen-Hsen Huang, Hsin-Hsi Chen",
-        "published": "2026-11-27",
+        "title": "Agent One Technical Report",
+        "url": "http://arxiv.org/abs/2612.07771v1",
+        "summary": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Eac…",
+        "authors": "Trinidad Monreal, Paula Riba, Hernán Chaves, Diego Fernández Slezak",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+        "url": "http://arxiv.org/abs/2612.07766v1",
+        "summary": "A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. It returns a subset-minimal certificate for a decided outcome, or the decision-relevant unknowns for …",
+        "authors": "Nghia Quang Nguyen, Hoang-Loc Cao, Truong Thanh Hung Nguyen, Tai Le Quy",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+        "url": "http://arxiv.org/abs/2612.07765v1",
+        "summary": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retentio…",
+        "authors": "Gyujun Jeong, Sungwon Cho, Minji Shon, Namhoon Kim",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+        "url": "http://arxiv.org/abs/2612.07734v1",
+        "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditione…",
+        "authors": "Bo Zhan, Junhao Tan, Rouru Ruan, Heshuai Li",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Generate First, Fix Together: A Future for Open Source? Insights from Mining the Agentic Development of ArtCraft",
+        "url": "http://arxiv.org/abs/2612.07731v1",
+        "summary": "ArtCraft is an open-source project in which a small core team used coding agents to build replicas of widely used commercial applications. After reports in forums and tech media, hundreds of external contributors joined, many of them using agents themselves. We mine the GitHub repositories of the first 13 apps, classify contributions as internal or external and as agentic or not, identify bug fixe…",
+        "authors": "Dominik Sobania, Martin Briesch",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection",
+        "url": "http://arxiv.org/abs/2612.07730v1",
+        "summary": "Learning curves describe how a machine learning algorithm's performance changes with more training data. In applications where data collection or annotation is costly, learning curves can be extrapolated to estimate future data requirements and reduce labeling waste. However, extrapolation remains challenging when curve shapes vary substantially across learners and tasks. Existing Bayesian curve e…",
+        "authors": "Cheng Yan, Steven Adriaensen, Johannes Hog, Herilalaina Rakotoarison",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
+        "url": "http://arxiv.org/abs/2612.07725v1",
+        "summary": "Generating time series from textual descriptions requires a model to synthesize a realistic signal that follows an underspecified natural-language condition. Existing methods usually learn a direct text-conditioned mapping, which places semantic grounding, multimodal uncertainty, and waveform synthesis inside a single conditional generator. This design offers no explicit mechanism for localizing w…",
+        "authors": "Wei Li, Jingge Xiao, Xiaofan Li, Li Sheng",
+        "published": "2026-12-04",
+        "tags": [
+          "retrieval"
+        ]
+      },
+      {
+        "title": "Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models",
+        "url": "http://arxiv.org/abs/2612.07723v1",
+        "summary": "Masked diffusion language models corrupt text by replacing tokens with a mask symbol, and in the standard formulation every token is masked with the same probability. Several methods make that probability depend on a per-token weight derived from a signal such as corpus frequency. Such a schedule can change three things at once: the masking rate, the spread of the weights across tokens, and which …",
+        "authors": "Övgü Özdemir, Erdem Akagündüz",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+        "url": "http://arxiv.org/abs/2612.07719v1",
+        "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibration and inference data without changing scene semantics: covariate shift. To study such integrated sensor-AI systems we turn to conformal pr…",
+        "authors": "Luis Marchante Arjona, Protim Bhattacharjee, Peter Jung",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+        "url": "http://arxiv.org/abs/2612.07712v1",
+        "summary": "On-policy self-distillation uses privileged training-time information to guide agents on their own trajectories, yet the teacher must evaluate each action through reasoning already generated by the student. We identify reasoning-induced action lock-in: erroneous reasoning biases both the student's action selection and the teacher's judgment, limiting the corrective influence of that information. O…",
+        "authors": "Lei Ye, Hao Chen, Yichen Zhang, Yonggang Qi",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+        "url": "http://arxiv.org/abs/2612.07709v1",
+        "summary": "Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechanisms -- binary spike outputs, temporal recurrence (leak), and reset-induced drops in membrane potential -- which together suppress activity propagation known as spike-rate collapse: (1) over time, w…",
+        "authors": "Reinier Willem Vos, Aurora Micheli, Nergis Tomen, Christophe De Wagter",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "STORM: Simplicial Topological Recurrent Models",
+        "url": "http://arxiv.org/abs/2612.07701v1",
+        "summary": "Many dynamical systems, from traffic networks to water infrastructure, involve signals and interactions across nodes, edges, and higher-order groups. Existing temporal models often ignore this structure or use it only as preprocessing, while graph-based approaches remain limited to pairwise relations. We introduce Simplicial Topological Recurrent Models (STORM), recurrent architectures on simplici…",
+        "authors": "Mohamed Salah Jebali, Claudio Battiloro, Elvin Isufi",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Short Signature-Free Transactions in Byzantine Consensus",
+        "url": "http://arxiv.org/abs/2612.07696v1",
+        "summary": "User signatures on transactions dominate the bandwidth of a post-quantum blockchain, as standardized signature schemes are over $10\\times$ larger than their elliptic-curve counterparts. We revisit an idea that dates back to PBFT, in which a user shares a symmetric key with every validator and authenticates a transaction with one message authentication code (MAC) per validator. We make two observat…",
+        "authors": "Patrick O'Grady, Guru-Vamsi Policharla",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "A multi-trajectory feasibility pump with shared-matrix batched PDLP on Ascend neural processing units",
+        "url": "http://arxiv.org/abs/2612.07691v1",
+        "summary": "The feasibility pump (FP) alternates integer rounding with linear programming (LP) projections onto the continuous relaxation. Exploring multiple trajectories from one root relaxation diversifies integer targets within a time budget, but separate per-trajectory projection LPs create a throughput bottleneck. For binary and mixed-binary programs, these LPs share the constraint matrix $A$ and bounds …",
+        "authors": "Longfei Wang, Junyan Liu, Fan Zhang, Xianfei Jin",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+        "url": "http://arxiv.org/abs/2612.07680v1",
+        "summary": "Rollback-capable diffusion language models (DLMs) can retract and correct erroneous tokens. However, rolling back a single token can change hidden states at other positions. These changes make existing key-value (KV) caches difficult to reuse directly. Local corrections thus require full-sequence recomputation, substantially increasing inference costs. Efficient KV caching that supports rollback i…",
+        "authors": "Xuning He, Qingyuan Shi, Binghuan Wang, Yu Wu",
+        "published": "2026-12-04",
         "tags": []
       }
     ],
     "github": [
       {
-        "title": "alesha-pro/llm.asm",
-        "url": "https://github.com/alesha-pro/llm.asm",
-        "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "stars": 4111,
-        "language": "Assembly",
-        "published": "2026-11-25",
-        "tags": []
-      },
-      {
-        "title": "nexu-io/opengame",
-        "url": "https://github.com/nexu-io/opengame",
-        "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playab…",
-        "stars": 4076,
-        "language": "TypeScript",
-        "published": "2026-11-25",
-        "tags": []
-      },
-      {
-        "title": "flint63-code/gitdesk-windows",
-        "url": "https://github.com/flint63-code/gitdesk-windows",
-        "summary": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-        "stars": 1674,
-        "language": "C#",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "sol1560/Captae",
-        "url": "https://github.com/sol1560/Captae",
-        "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-        "stars": 1512,
+        "title": "wrong-nebula/sculta",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 12540,
         "language": "Rust",
-        "published": "2026-11-26",
+        "published": "2026-12-02",
         "tags": []
       },
       {
-        "title": "Red2076-arch/waifu2x-image-upscaler-windows",
-        "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-        "summary": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-        "stars": 1451,
-        "language": "C++",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "chunkbuffer/gemma-3-local-ai-win64",
-        "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
-        "summary": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
-        "stars": 710,
-        "language": "Python",
-        "published": "2026-11-30",
-        "tags": []
-      },
-      {
-        "title": "Moh4696/inkworks-skill",
-        "url": "https://github.com/Moh4696/inkworks-skill",
-        "summary": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-        "stars": 686,
+        "title": "HKUDS/Game-Anything",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "summary": "Game-Anything: Play Games. Learn Anything",
+        "stars": 2176,
         "language": "JavaScript",
-        "published": "2026-11-25",
+        "published": "2026-12-06",
         "tags": []
       },
       {
-        "title": "Graysons504/liveportrait-webui",
-        "url": "https://github.com/Graysons504/liveportrait-webui",
-        "summary": "LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait Webui",
-        "stars": 589,
-        "language": "Python",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
-        "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
-        "summary": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
-        "stars": 509,
-        "language": "C++",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "Root0ne/gguf-radar",
-        "url": "https://github.com/Root0ne/gguf-radar",
-        "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-        "stars": 499,
-        "language": "Python",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "xuliang2024/video-watermark-remover",
-        "url": "https://github.com/xuliang2024/video-watermark-remover",
-        "summary": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, S…",
-        "stars": 498,
-        "language": "TypeScript",
-        "published": "2026-11-24",
-        "tags": []
-      },
-      {
-        "title": "Ivory-73/cyberpunk-2077-modding-framework",
-        "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
-        "summary": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
-        "stars": 489,
-        "language": "C++",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "ghost075364/luau-windows-runtime",
-        "url": "https://github.com/ghost075364/luau-windows-runtime",
-        "summary": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
-        "stars": 489,
-        "language": "Rust",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "Luna44493/dwarf-fortress-tools",
-        "url": "https://github.com/Luna44493/dwarf-fortress-tools",
-        "summary": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
-        "stars": 487,
-        "language": "C++",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "Wolf4377/directx-game-enhancer",
-        "url": "https://github.com/Wolf4377/directx-game-enhancer",
-        "summary": "Open-source DirectX game modding toolkit for shader replacement, HDR enhancements, overlays, and graphics customization on Windows.",
-        "stars": 477,
-        "language": "HLSL",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "flux-3073/lua-code-formatter-windows",
-        "url": "https://github.com/flux-3073/lua-code-formatter-windows",
-        "summary": "Free Windows Lua and Luau code formatter with automatic formatting, consistent style, and a simple desktop GUI.",
-        "stars": 472,
-        "language": "Rust",
-        "published": "2026-11-29",
-        "tags": []
-      },
-      {
-        "title": "mocasus/unprompted",
-        "url": "https://github.com/mocasus/unprompted",
-        "summary": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents",
-        "stars": 463,
+        "title": "xikhar/pixelcore",
+        "url": "https://github.com/xikhar/pixelcore",
+        "summary": "An Agent Skill for making pixel art games and animations",
+        "stars": 1411,
         "language": "JavaScript",
-        "published": "2026-11-29",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "elderrampart/automatic1111-local-ai",
-        "url": "https://github.com/elderrampart/automatic1111-local-ai",
-        "summary": "Automatic1111, Automatic1111 Windows x64 Portable, Automatic1111 Local AI WebUI FP8 CUDA Download, Automatic1111 Local AI",
-        "stars": 388,
+        "title": "paipiange/uncensored-nsfw-ai-zh",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "stars": 1350,
+        "language": "HTML",
+        "published": "2026-12-01",
+        "tags": []
+      },
+      {
+        "title": "seeARMS/keystone",
+        "url": "https://github.com/seeARMS/keystone",
+        "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "stars": 1296,
         "language": "Python",
-        "published": "2026-11-30",
+        "published": "2026-12-01",
         "tags": []
       },
       {
-        "title": "closure5573/facefusion-fp8",
-        "url": "https://github.com/closure5573/facefusion-fp8",
-        "summary": "FaceFusion, FaceFusion Windows x64 Portable, FaceFusion Local AI WebUI FP8 CUDA Download, Facefusion Fp8",
-        "stars": 378,
+        "title": "DimitriFourny/vibeOS",
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "summary": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "stars": 854,
+        "language": "Rust",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "sarvarbekabdupattoyev/dictator-win",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "summary": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "stars": 817,
         "language": "Python",
-        "published": "2026-11-30",
+        "published": "2026-12-03",
         "tags": []
       },
       {
-        "title": "lrahimi24/applio-fp8",
-        "url": "https://github.com/lrahimi24/applio-fp8",
-        "summary": "Applio, Applio Windows x64 Portable, Applio Local AI WebUI FP8 CUDA Download, Applio Fp8",
-        "stars": 361,
+        "title": "datawhalechina/how-agentic",
+        "url": "https://github.com/datawhalechina/how-agentic",
+        "summary": "📚 《从零开始设计智能体》",
+        "stars": 770,
         "language": "Python",
-        "published": "2026-11-30",
+        "published": "2026-12-04",
         "tags": []
       },
       {
-        "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-        "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
-        "summary": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
-        "stars": 346,
+        "title": "EL4CTEO/rust-blender-mcp",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "summary": "Blender MCP, in Rust. 20x faster tool calls.",
+        "stars": 658,
+        "language": "Rust",
+        "published": "2026-12-03",
+        "tags": []
+      },
+      {
+        "title": "l0K1ngg/how-to-train-your-gpt-zh",
+        "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+        "summary": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+        "stars": 546,
+        "language": "Jupyter Notebook",
+        "published": "2026-12-01",
+        "tags": []
+      },
+      {
+        "title": "sidharthrajaram/walle",
+        "url": "https://github.com/sidharthrajaram/walle",
+        "summary": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+        "stars": 518,
+        "language": "Swift",
+        "published": "2026-12-01",
+        "tags": []
+      },
+      {
+        "title": "matheusmongarde/zapflow",
+        "url": "https://github.com/matheusmongarde/zapflow",
+        "summary": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+        "stars": 428,
+        "language": "JavaScript",
+        "published": "2026-12-02",
+        "tags": []
+      },
+      {
+        "title": "coytx/gora",
+        "url": "https://github.com/coytx/gora",
+        "summary": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
+        "stars": 418,
+        "language": "TypeScript",
+        "published": "2026-12-05",
+        "tags": []
+      },
+      {
+        "title": "aporiafox/AI-Xue",
+        "url": "https://github.com/aporiafox/AI-Xue",
+        "summary": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+        "stars": 373,
+        "language": "Typst",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "theNetworkChuck/the-burrow",
+        "url": "https://github.com/theNetworkChuck/the-burrow",
+        "summary": "A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI.",
+        "stars": 330,
+        "language": "TypeScript",
+        "published": "2026-12-01",
+        "tags": []
+      },
+      {
+        "title": "mrnote-ai/MRNote",
+        "url": "https://github.com/mrnote-ai/MRNote",
+        "summary": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative an…",
+        "stars": 309,
+        "language": "TypeScript",
+        "published": "2026-12-02",
+        "tags": []
+      },
+      {
+        "title": "sai2fast/zword",
+        "url": "https://github.com/sai2fast/zword",
+        "summary": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stars": 302,
+        "language": "Rust",
+        "published": "2026-12-07",
+        "tags": []
+      },
+      {
+        "title": "liebridunin1973/meshmuse",
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 295,
+        "language": "—",
+        "published": "2026-12-07",
+        "tags": []
+      },
+      {
+        "title": "sakuraoxo-clio/weiyu-vibevideo-skills",
+        "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+        "summary": "喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0",
+        "stars": 292,
+        "language": "TypeScript",
+        "published": "2026-12-05",
+        "tags": []
+      },
+      {
+        "title": "d3xvn/pawn",
+        "url": "https://github.com/d3xvn/pawn",
+        "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+        "stars": 277,
         "language": "Python",
-        "published": "2026-11-24",
+        "published": "2026-12-06",
         "tags": []
       },
       {
-        "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
-        "url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
-        "summary": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
-        "stars": 345,
+        "title": "pihedy/laravel-cobol",
+        "url": "https://github.com/pihedy/laravel-cobol",
+        "summary": "The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally.",
+        "stars": 230,
+        "language": "COBOL",
+        "published": "2026-12-02",
+        "tags": []
+      },
+      {
+        "title": "nazribenla/jastxmarket",
+        "url": "https://github.com/nazribenla/jastxmarket",
+        "summary": "JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative…",
+        "stars": 220,
+        "language": "TypeScript",
+        "published": "2026-12-05",
+        "tags": []
+      },
+      {
+        "title": "NinjaStation/phonebox-pro",
+        "url": "https://github.com/NinjaStation/phonebox-pro",
+        "summary": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
+        "stars": 219,
+        "language": "—",
+        "published": "2026-12-04",
+        "tags": []
+      },
+      {
+        "title": "zellige-ai/basinkv",
+        "url": "https://github.com/zellige-ai/basinkv",
+        "summary": "Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1",
+        "stars": 213,
         "language": "Python",
-        "published": "2026-11-30",
+        "published": "2026-12-01",
         "tags": []
       },
       {
-        "title": "umbercellar/fish-speech-local-ai",
-        "url": "https://github.com/umbercellar/fish-speech-local-ai",
-        "summary": "Fish Speech, Fish Speech Download Free Windows x64, Fish Speech Pro Portable Setup Studio Edition, Fish Speech Local AI",
-        "stars": 344,
-        "language": "Python",
-        "published": "2026-11-30",
-        "tags": []
-      },
-      {
-        "title": "51bodila/Gemini-TradingAgents",
-        "url": "https://github.com/51bodila/Gemini-TradingAgents",
-        "summary": "",
-        "stars": 339,
-        "language": "Python",
-        "published": "2026-11-25",
-        "tags": []
-      },
-      {
-        "title": "pinepointer/valorant-external-cheat-x64",
-        "url": "https://github.com/pinepointer/valorant-external-cheat-x64",
-        "summary": "Valorant Cheat, Valorant Cheats, Valorant Hack, Valorant External ESP Aimbot Triggerbot, Valorant, Valorant Windows x64 Portable, Valorant Local AI WebUI FP8 CUDA Download, Valorant External Cheat",
-        "stars": 319,
-        "language": "C++",
-        "published": "2026-11-30",
+        "title": "agnogad/ohmyrust",
+        "url": "https://github.com/agnogad/ohmyrust",
+        "summary": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+        "stars": 212,
+        "language": "JavaScript",
+        "published": "2026-12-05",
         "tags": []
       }
     ],
     "hackernews": [
       {
-        "title": "I'm not convinced the AI bubble exists",
-        "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
-        "summary": "",
-        "points": 581,
-        "comments": 975,
-        "hn_url": "https://news.ycombinator.com/item?id=50418975",
-        "published": "2026-11-08",
-        "top_comments": [
-          {
-            "author": "Breza",
-            "text": "There's a related fact as well: in order to make a profit in the AI race, a company must have the best cost-adjusted model. In order to have the best model, they must keep pushing R&D. Pushing more R&D hurts profits. Imagine if Ford had to reinvent the engine every model year to get people to buy their cars."
-          },
-          {
-            "author": "Breza",
-            "text": "I was surprised to look at the Microsoft S1 and find $0 under \"Total long-term debt.\" And they had profits of $24 million on $140 million in revenue. It's hard to see where Anthropic will get the cash to simultaneously maintain its edge in a fast moving field, service its debt, and keep up with shareholder revenue expe…"
-          },
-          {
-            "author": "PinkaDunka",
-            "text": "Fair point. I guess it all depends on how much they are making on price-insensitive or not tech-savvy users. If they are making all this margin on subscriptions to ordinary people - fantastic. If all the margin on businesses which can replace url and api token any moment - disaster."
-          },
-          {
-            "author": "hollowonepl",
-            "text": "That’s fine. We are on the same page right now :>"
-          },
-          {
-            "author": "girvo",
-            "text": "Up in the air at the moment, it's still mostly the developers using the open models, but we'll see. https://www.jan.ai/ is what I've been using myself outside of work, it's decent, built around \"projects\" and adding files into it etc., but it's not quite the same thing as what Claude Desktop/ChatGPT Desktop can do. Lig…"
-          }
-        ],
-        "discussion_summary": "",
-        "tags": []
-      },
-      {
-        "title": "AI is forcing us to pay off 40 years of technical debt",
-        "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
-        "summary": "",
-        "points": 1310,
-        "comments": 753,
-        "hn_url": "https://news.ycombinator.com/item?id=50364336",
-        "published": "2026-11-04",
-        "top_comments": [
-          {
-            "author": "_ph_",
-            "text": "Right, this bug is purely a C problem. In general, I am very in favor of languages running on a bytecode VM as this reduces the attack surface considerably. But the implementation language of the VM should be a \"safe\" language. Which C is not."
-          },
-          {
-            "author": "_ph_",
-            "text": "I fully agree with the notion that it isn't appropriate for large parts of our industry and thus would be a disservice to actual engineers. But the question remains: should software be more treated as engineering, especially as more and more even small faults can have huge security implications? Shouldn't we more aspir…"
-          },
-          {
-            "author": "owenfar",
-            "text": "PHP didn't stand for `personal home page` as far as I know it was PHP: Hypertext Preprocessor... so much for the research, but it goes to show it was probably written by a human"
-          },
-          {
-            "author": "fg137",
-            "text": "I fully agree that there is a code review problem. But the management chain doesn't particularly care about that, even less so with AI."
-          },
-          {
-            "author": "gopher_space",
-            "text": "Demonstrate the good vs bad test cases to people by doing an obviation pass over your test suite. Lots of things to look for, like misunderstanding the flow of data authority or testing against things that are fundamentally Somebody Else's Problem. A base exercise in this vein would be asking someone to describe how a …"
-          },
-          {
-            "author": "godshatter",
-            "text": "I wonder how many vulnerabilities exist in each project, and how long it will take for all of them to be patched (and any new vulnerabilities from the patches are also patched) until we get a bug-free system everywhere. There's enough new code being written to feed the AI vulnerability finding machine that I don't see …"
-          }
-        ],
-        "discussion_summary": "",
-        "tags": []
-      },
-      {
         "title": "AI is killing All About Berlin",
         "url": "https://nicolasbouliane.com/blog/death-by-ai",
         "summary": "",
         "points": 823,
-        "comments": 715,
+        "comments": 711,
         "hn_url": "https://news.ycombinator.com/item?id=50542705",
         "published": "2026-11-18",
         "top_comments": [
@@ -714,6 +649,43 @@
         "tags": [
           "agents"
         ]
+      },
+      {
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "summary": "",
+        "points": 1002,
+        "comments": 679,
+        "hn_url": "https://news.ycombinator.com/item?id=50762585",
+        "published": "2026-12-04",
+        "top_comments": [
+          {
+            "author": "scott_w",
+            "text": "The cases I’m citing are where police literally just looked up the databases they have access to. Taking the original comment: > You're probably less interesting to them than you believe you are. My point is that you don’t have to be interesting to “the state.” Just interesting to someone in that system for government …"
+          },
+          {
+            "author": "rithdmc",
+            "text": "> even curves, which I think anthropic recently reverse engineered suggesting this was an unwarranted concern An AI lab did determine that the curve parameters were generated using a timestamp. There's no reasonable step from that to believing there are no concerns around why those parameters were chosen."
+          },
+          {
+            "author": "Davidzheng",
+            "text": "Not an expert but i think the first thing you notice is roughly the number of primes is like n/log(n) which is prime number theorem [ratio goes to 1 as n goes infinity] Then you subtract say n/log(n) and study the error term. Then probably really fast you see the error is bounded by constant* sqrt(n) and no better (for…"
+          },
+          {
+            "author": "monocasa",
+            "text": "They stopped as late as 2019. Though the serial protocol it used is still used in some cases. It was very useful to have a key fill device that was just a half dozen TTL chips that could be visually inspected, a very simple protocol that doesn't have the baggage of something like USB, combined with offline non electron…"
+          },
+          {
+            "author": "tptacek",
+            "text": "Something everyone has to contend with is the chorus of voices who know exactly two things about cryptography: 1. NSA is bad. 2. Daniel J. Bernstein is good. They then axiomatically derive all of the rest of cryptography and wind up in various weird places, like \"RSA is the only secure cryptography\" (speaking, in this …"
+          },
+          {
+            "author": "lowbloodsugar",
+            "text": "Well I guess nobody has been bothered to explain to you what a tautology is."
+          }
+        ],
+        "discussion_summary": "",
+        "tags": []
       },
       {
         "title": "All AI-generated code should be Open Source",
@@ -794,7 +766,7 @@
         "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
         "summary": "",
         "points": 648,
-        "comments": 626,
+        "comments": 624,
         "hn_url": "https://news.ycombinator.com/item?id=50438318",
         "published": "2026-11-10",
         "top_comments": [
@@ -826,8 +798,8 @@
         "title": "Google's AI answers reducing search traffic by 40%",
         "url": "https://revscope.co/blog/search-seo-geo-2026/",
         "summary": "",
-        "points": 714,
-        "comments": 565,
+        "points": 715,
+        "comments": 564,
         "hn_url": "https://news.ycombinator.com/item?id=50540178",
         "published": "2026-11-18",
         "top_comments": [
@@ -858,169 +830,293 @@
         ],
         "discussion_summary": "",
         "tags": []
+      },
+      {
+        "title": "AI made self-hosting fun again",
+        "url": "https://janlukas.blog/posts/ai-self-hosting",
+        "summary": "",
+        "points": 1182,
+        "comments": 559,
+        "hn_url": "https://news.ycombinator.com/item?id=50660180",
+        "published": "2026-11-26",
+        "top_comments": [
+          {
+            "author": "bitclaw",
+            "text": "I run all my products on Hetzner boxes that cost €5.99 a month, 2 vCPU and 4 GB, and I load tested my own SaaS template on one of them last week. Every user has their own SQLite database, and with each user saving every 30 seconds it handled 3,500 users online at the same time without losing a write. I moved off Vercel…"
+          },
+          {
+            "author": "obkaro",
+            "text": "Depends which part you think is the fun part I guess. Agents manage my main server at home (Proxmox + a bunch of services) and I'd take that over hours of pain any day"
+          },
+          {
+            "author": "stsch",
+            "text": "Why? It doesn't mean I don't want a good product. But prior to AI, both worlds could be combined, especially during my dayjob."
+          },
+          {
+            "author": "Willish42",
+            "text": "> Solo vibey self hosting llm usage - bliss. > Corporate agentic engineering working with others - soul crushing. This captures the dichotomy I've been experiencing so accurately! It reminds me a bit of the old sayings around styleguides where _my_ code looks fine to me, but everybody else's is unreadable/slop/etc. Onl…"
+          },
+          {
+            "author": "joshstrange",
+            "text": "I’m currently running 77 docker containers to support 43 different “services” from my main home server. There is some room for consolidation, but at the end of the day I just need more RAM and compute. I’ve hit OOM and other resource exhaustion from running GH action workers on the machine so I’ve had to just pay for c…"
+          }
+        ],
+        "discussion_summary": "",
+        "tags": []
       }
     ],
     "blogs": [
       {
-        "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-        "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+        "title": "How IBM automated IAM access key governance at enterprise scale",
+        "url": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+        "summary": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in your own environment.",
+        "blog": "AWS Architecture Blog",
+        "published": "2026-12-07",
+        "tags": []
+      },
+      {
+        "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+        "url": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+        "summary": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-service access.",
+        "blog": "AWS Architecture Blog",
+        "published": "2026-12-07",
+        "tags": [
+          "retrieval",
+          "warstory"
+        ]
+      },
+      {
+        "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+        "url": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+        "summary": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.",
+        "blog": "AWS Architecture Blog",
+        "published": "2026-12-07",
+        "tags": [
+          "retrieval",
+          "warstory"
+        ]
+      },
+      {
+        "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+        "url": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+        "summary": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.",
+        "blog": "AWS Architecture Blog",
+        "published": "2026-12-07",
+        "tags": []
+      },
+      {
+        "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+        "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+        "summary": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.",
+        "blog": "AWS Architecture Blog",
+        "published": "2026-12-07",
+        "tags": [
+          "warstory"
+        ]
+      },
+      {
+        "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+        "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
         "summary": "",
         "blog": "Netflix TechBlog",
-        "published": "2026-11-30",
+        "published": "2026-12-07",
         "tags": []
       },
       {
-        "title": "Introducing Search for Agents",
-        "url": "https://blog.cloudflare.com/search-for-agents/",
-        "summary": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
+        "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
+        "summary": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
         "blog": "Cloudflare Blog",
-        "published": "2026-11-25",
+        "published": "2026-12-03",
+        "tags": []
+      },
+      {
+        "title": "Varlock is joining Cloudflare",
+        "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+        "summary": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+        "blog": "Cloudflare Blog",
+        "published": "2026-12-02",
+        "tags": []
+      },
+      {
+        "title": "Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+        "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+        "blog": "Cloudflare Blog",
+        "published": "2026-12-01",
+        "tags": []
+      },
+      {
+        "title": "Fragments: December 5",
+        "url": "https://martinfowler.com/fragments/2026-12-05.html",
+        "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’…",
+        "blog": "Martin Fowler",
+        "published": "2026-12-05",
+        "tags": []
+      },
+      {
+        "title": "Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster",
+        "url": "https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-07",
+        "tags": []
+      },
+      {
+        "title": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+        "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Le…",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-07",
+        "tags": [
+          "retrieval"
+        ]
+      },
+      {
+        "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+        "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in. By Steef-Jan Wiggers",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-07",
+        "tags": [
+          "agents",
+          "warstory"
+        ]
+      },
+      {
+        "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+        "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing new foundation models, previewing services to build and manage AI agents, and launching new infrastructure for AI workloads. By Renato Losio",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-06",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "Java News Roundup: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API, Lottie4J",
-        "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "This week's Java roundup for November 23rd, 2026, features news highlighting: the Vector API Proposed to Target for JDK 28; GA releases of Quarkus 4.0, Hibernate Reactive 5.0 and Apache Juneau 10.0; a point release of Lottie4J; and introducing the Kotlin Security Newsletter. By Michael Redlich",
+        "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+        "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "At Ignite 2026, Microsoft moved Foundry Local, confidential VMs and GitHub Enterprise Local to general availability on Azure Local, the on-premises platform under its Sovereign Private Cloud, and put an agent service, a connected-to-disconnected transition, DocumentDB and Blob Storage into preview. Multitenancy is coming for qualified customers; NVIDIA HGX B300 systems are announced with no date. …",
         "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-30",
+        "published": "2026-12-06",
+        "tags": [
+          "agents"
+        ]
+      },
+      {
+        "title": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+        "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Recently released on GitHub, Google ABFS (Another Build File Service) aims to accelerate development on large Git repositories by reducing checkout and build times. Originally developed to speed up Android builds, ABFS is being extended to work with Bazel and Chromium. By Sergio De Simone",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-05",
         "tags": []
       },
       {
-        "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-        "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "DoorDash introduced Decoupled Search Grounding, an MCP-compatible gateway that separates web retrieval from LLM reasoning. It supports interchangeable search providers, exact and semantic caching, configurable retrieval depth, and provider fallbacks. In production query-intent evaluations, it reduced search costs by more than 98% while maintaining accuracy comparable to native search grounding. By…",
+        "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+        "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Cloudflare has adopted QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, QuePaxa allows nodes to make progress despite leader failures, potentially reducing delays caused by leader election and recovery. By Renato Losio",
         "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-30",
+        "published": "2026-12-05",
+        "tags": [
+          "warstory"
+        ]
+      },
+      {
+        "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+        "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Uber's AutoClean system has removed more than 16,000 stale feature flags and over 1 million lines of code across its monorepositories. The workflow combines AI agents, PolyglotPiranha structural transformations, CI repair, and independent CodeCourt validation before changes reach owning teams for human review. By Leela Kumili",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-04",
+        "tags": [
+          "agents"
+        ]
+      },
+      {
+        "title": "Presentation: The Hidden Power of Boring Problems",
+        "url": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Yinka Omole discusses why predictions of programming's demise miss the mark. Drawing lessons from Postgres, WhatsApp, and Netscape, he explains how senior engineers and architects can leverage innovation tokens, resist hype-driven rewrites, and invest in durable problem layers - like state machines and idempotency - that compound career leverage and technical resilience across shifting paradigms. …",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-04",
+        "tags": [
+          "warstory"
+        ]
+      },
+      {
+        "title": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions inside PostgreSQ",
+        "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Microsoft has made Azure HorizonDB, its PostgreSQL-compatible database with disaggregated compute and storage, generally available in 13 regions, a year after its Ignite 2025 preview. The release adds in-database AI functions and hybrid search, while a serverless Fabric HorizonDB enters preview and several operational features remain missing. By Steef-Jan Wiggers",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-04",
+        "tags": [
+          "retrieval"
+        ]
+      },
+      {
+        "title": "DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines",
+        "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "DigitalOcean MicroVMs, now generally available, provide fast, isolated, on-demand virtual machines designed for AI agents, coding platforms, and other workloads requiring secure compute environments that can be paused and resumed without incurring idle compute charges. By Sergio De Simone",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-03",
+        "tags": [
+          "agents"
+        ]
+      },
+      {
+        "title": "Datadog State of Java Report",
+        "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Datadog, a leading observability company, has released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends. By Ben Evans",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-02",
+        "tags": []
+      },
+      {
+        "title": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+        "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, and demand providers, using AdSpec and request extensions to keep product context out of the core marketplace. Uber adds provider failure isolation and separate production fleets while retaining a shared codebase. By Leel…",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-02",
+        "tags": [
+          "warstory"
+        ]
+      },
+      {
+        "title": "Presentation: Refreshing Stale Code Intelligence",
+        "url": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Jeff Smith discusses the \"intelligence gap\" in agentic code generation, explaining why RAG cannot retrieve undocumented tribal knowledge. He shares concrete data on PR review fatigue, repo fingerprinting, and practical workflows for engineering leaders to extract architectural constraints, prioritize finite context budgets, and enforce durable codebase rules across the SDLC. By Jeff Smith",
+        "blog": "InfoQ Architecture & Design",
+        "published": "2026-12-02",
         "tags": [
           "retrieval",
-          "warstory"
+          "agents"
         ]
       },
       {
-        "title": "Microsoft Foundry Adds an Optimization Loop for Production Agents",
-        "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Microsoft has added continuous improvement to Microsoft Foundry, linking production traces, expert annotations, and evaluations to an agent optimizer that proposes and ranks changes to an agent's instructions, skills, and model. Insights are generally available, while the optimizer and training options remain in preview. By Steef-Jan Wiggers",
+        "title": "Cloudflare Open-Sources its Kitesurf Browser Engine for AI Agents",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
+        "summary": "Cloudflare has published Kitesurf, its Rust-and-WebAssembly browser engine for AI agents, on GitHub under Apache 2.0, three months after promising to. The engine speaks the Chrome DevTools Protocol, runs locally with Wrangler, and deploys to a Workers Paid plan with no authentication of its own. Agent builders on Reddit ask whether a bot-blocking company's browser will get past bot detection. By S…",
         "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-30",
+        "published": "2026-12-02",
         "tags": [
           "agents"
         ]
       },
       {
-        "title": "AWS Introduces Centralized Workforce Access to IAM Roles across Accounts",
-        "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "AWS recently introduced Account Access Manager to centrally assign workforce users and groups to existing IAM roles across an organization, preserving custom trust policies and ABAC configurations while improving individual identity attribution and auditability. By Renato Losio",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-28",
-        "tags": []
-      },
-      {
-        "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-        "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-28",
-        "tags": [
-          "agents"
-        ]
-      },
-      {
-        "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-        "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Netflix developed Quasar, an internal tool that combines semantic code indexing and API comparisons to identify downstream consumers affected by library changes. Using SCIP, Amazon S3, and Athena, it traces API references across repositories, helping maintainers assess migration impact and make informed release decisions. Netflix is also exploring agent-assisted consumer migrations. By Leela Kumil…",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-27",
-        "tags": [
-          "agents",
-          "warstory"
-        ]
-      },
-      {
-        "title": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-        "url": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Saranya Vedagiri explains how to design resilient, low-latency distributed APIs under 100ms. Drawing on practical scale at eBay, she discusses hop-by-hop latency budgets, async fanout tradeoffs, thread pool sizing, caching, and circuit breakers. Learn actionable strategies to eliminate tail-latency bottlenecks and establish performance-first engineering practices. By Saranya Vedagiri",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Article: Engineering Reliable Telematics from Smartphone Sensors",
-        "url": "https://www.infoq.com/articles/engineering-reliable-smartphone-sensor-telematics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Smartphones make telematics more accessible by combining location, motion sensors, computing power, and connectivity in a single device. But the convenience comes with a trade-off: device placement varies, sampling behavior is managed by the mobile platform, and measurements have different timing and coordinate semantics. This article explores a six-stage architecture to address these challenges. …",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-27",
-        "tags": []
-      },
-      {
-        "title": "Presentation: Finetuning Your Embedding Model for Better Search: Learning from Agentic Search at Dell",
-        "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models. She discusses data prep with hard negatives, distributed InfoNCE loss training on H100 GPUs, automated hyperparameter tuning, and production evaluation using LLM-as-a-judge. By Rachel Shalom",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-26",
-        "tags": [
-          "retrieval",
-          "agents",
-          "warstory"
-        ]
-      },
-      {
-        "title": "Recap of Microsoft Ignite 2026: Copilot as the Work OS and Agent Governance",
-        "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "At Ignite 2026, Microsoft positioned Copilot as the operating system for work and extended agent identity, governance, and cost controls across Azure, Foundry, Entra, and Defender. Highlights include Cobalt 200 VMs, Azure HorizonDB, a continuous improvement loop in Foundry, Microsoft IQ, a standalone Azure AI Gateway, and Windows Server 2028. By Steef-Jan Wiggers",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-26",
-        "tags": [
-          "agents"
-        ]
-      },
-      {
-        "title": "DeepMind's Gemini Robotics 2.5 Aims to Make Robots Safer, More Dexterous, and Faster Learners",
-        "url": "https://www.infoq.com/news/2026/11/deepmind-gemini-robotics-2-5/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Google DeepMind introduced Gemini Robotics 2.5, a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, and learning speed, while enabling safer operation in unstructured real-world environments. By Sergio De Simone",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-25",
+        "title": "Securing internet commerce with post-quantum cryptography (PQC)",
+        "url": "https://stripe.com/blog/pqc",
+        "summary": "To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks. Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.",
+        "blog": "Stripe Engineering",
+        "published": "2026-12-03",
         "tags": [
           "warstory"
         ]
       },
       {
-        "title": "DoorDash Scales Dispatch 10x While Maintaining 99.99% Peak Availability",
-        "url": "https://www.infoq.com/news/2026/11/doordash-dispatch-redesign/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "DoorDash has redesigned its real-time dispatch platform, replacing a monolithic optimization engine with a distributed architecture that separates coordination from computation. The new system delivers 10x higher throughput and more than 99.99% peak availability. It also supports hybrid machine learning inference and multi-agent reinforcement learning to dynamically optimize delivery assignments. …",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-25",
-        "tags": [
-          "agents"
-        ]
-      },
-      {
-        "title": "Presentation: Learning out Loud (under Near-Existential Pressure)",
-        "url": "https://www.infoq.com/presentations/ai-engineering-culture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "Laura Savino discusses the psychological friction of AI adoption for senior engineers & architects. She explains how shifting from static expertise to learning in public lowers anxiety, accelerates tooling fluency, and prevents burnout. Leaders will discover actionable strategies to support their teams, debunk tech zealotry, and foster an adaptive engineering culture that thrives during upheaval. …",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-25",
+        "title": "Launch global cards faster with Stripe’s managed stablecoin card program",
+        "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+        "summary": "Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.",
+        "blog": "Stripe Engineering",
+        "published": "2026-12-02",
         "tags": []
-      },
-      {
-        "title": "AWS Lambda Doubles Its Timeout to 30 Minutes after Eight Years at 15",
-        "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "AWS has raised the maximum timeout of on-demand Lambda Event Functions from 15 to 30 minutes in all commercial regions, with no opt-in and no new pricing. The limit had stood since 2018. AWS's post lists the costs: twice the concurrency at the same request rate, three-hour SQS visibility timeouts, and Kafka mappings that must be recreated. Practitioners welcome it and ask what belongs elsewhere. B…",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-25",
-        "tags": []
-      },
-      {
-        "title": "OpenAI Scales Git for Coding Agents with Pando",
-        "url": "https://www.infoq.com/news/2026/11/openai-git-pando/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design",
-        "summary": "OpenAI has detailed Pando, a new backend that scales Git for concurrent coding-agent workloads without replacing familiar Git workflows. The company reports nearly 80% lower median push latency by coordinating branch updates independently and reusing stored packfiles across fetches. By Eran Stiller",
-        "blog": "InfoQ Architecture & Design",
-        "published": "2026-11-24",
-        "tags": [
-          "agents",
-          "warstory"
-        ]
       }
     ]
   }
